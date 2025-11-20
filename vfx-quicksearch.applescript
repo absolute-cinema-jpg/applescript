@@ -1,4 +1,4 @@
-set vfxDirectory to POSIX file "vfx folder directory"
+set vfxDirectory to "vfx folder directory"
 
 set userInput to text returned of (display dialog "Which VFX folder?" & return & "FORMAT: 000_0000" default answer "")
 
@@ -15,7 +15,7 @@ else if userInput is "misc2" then
 else if userInput is "misc3" then
 	set filePath to POSIX file "misc folder directory 3"
 else
-	set filePath to POSIX file (vfxDirectory & first item of inputItems & "/" & userInput)
+	set filePath to POSIX file (vfxDirectory & "/" & first item of inputItems & "/" & userInput)
 end if
 
 tell application "Finder"
